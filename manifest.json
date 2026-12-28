@@ -48,6 +48,13 @@
       "author": "alghostzx",
       "description": "Excludes tracks matching Title, Album, Artist, Filename/Path, or Genre regex patterns from AI analysis, purges already-analyzed matching tracks from the vector database, and unblocks tracks when filters are relaxed.",
       "pluginUrl": "https://raw.githubusercontent.com/alghostzx/AudioMuse-Analysis-Excluder/main/plugins/AnalysisExcluder/plugin.json"
+    },
+    {
+      "id": "vibe_search",
+      "name": "Vibe Search",
+      "author": "Divi19",
+      "description": "Search your library by how music sounds and feels (\"rainy Sunday coffee shop\", \"upbeat but melancholic, no vocals\"), find songs with the same vibe, and save the results as playlists. Uses a small open (Apache-2.0) music-text model that runs on a CPU.",
+      "pluginUrl": "https://huggingface.co/Divi19/vibe-embed/resolve/main/plugin/plugins/VibeSearch/plugin.json"
     }
   ]
 }

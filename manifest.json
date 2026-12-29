@@ -55,6 +55,13 @@
       "author": "Divi19",
       "description": "Search your library by how music sounds and feels (\"rainy Sunday coffee shop\", \"upbeat but melancholic, no vocals\"), find songs with the same vibe, and save the results as playlists. Uses a small open (Apache-2.0) music-text model that runs on a CPU.",
       "pluginUrl": "https://huggingface.co/Divi19/vibe-embed/resolve/main/plugin/plugins/VibeSearch/plugin.json"
+    },
+    {
+      "id": "vulkan_backend",
+      "name": "Vulkan Backend",
+      "author": "braccae",
+      "description": "Accelerates AudioMuse-AI ONNX analysis (MusiCNN, DCLAP, neural fingerprint) on Intel, AMD, and NVIDIA GPUs via ONNX Runtime's WebGPU/Vulkan execution provider, and replaces Whisper lyrics ASR with whisper.cpp using Vulkan (auto-downloads prebuilt binaries for x86_64, no-AVX2, and ARM64). Worker-only; requires /dev/dri GPU passthrough and container Vulkan runtime libraries (libvulkan1 + a Vulkan ICD such as mesa-vulkan-drivers). Docs: https://github.com/braccae/audiomuse-vulkan-plugin",
+      "pluginUrl": "https://raw.githubusercontent.com/braccae/audiomuse-vulkan-plugin/main/plugin.json"
     }
   ]
 }
